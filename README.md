@@ -2,7 +2,7 @@
 
 I’m a computer science student who builds developer tools and contributes to open source. I spend most of my open-source time on Go, observability, and Kubernetes.
 
-[Portfolio](https://vaishnav.email)
+[Portfolio](https://vaishnav.site)
 
 ## Open source
 
